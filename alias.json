@@ -6,7 +6,7 @@
     6     "url":
       "https://github.com/Nidzoki/win-alias/releases/download/v1.0.0/al
       ias.exe",
-    7     "hash": "SHA256_HASH_HERE",
+    7     "hash": "8F58CDD17EF0528A947FFF093A3E634271B73C90E94AF3CACC66A5C5CA8A1BB1",
     8     "bin": "alias.exe",
     9     "checkver": "github",
    10     "autoupdate": {
