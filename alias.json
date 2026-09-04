@@ -1,14 +1,13 @@
-{    
-    "version": "1.0.0",
+{
+    "version": "1.0.1",
     "description": "Linux-like aliases for Windows CMD.",
     "homepage": "https://github.com/Nidzoki/win-alias",
     "license": "MIT",
-    "url": "https://github.com/Nidzoki/win-alias/releases/download/v1.0.0/alias.exe",
-    "hash": "8F58CDD17EF0528A947FFF093A3E634271B73C90E94AF3CACC66A5C5CA8A1BB1",
-     "bin": "alias.exe",
+    "url": "https://github.com/Nidzoki/win-alias/releases/download/v1.0.1/win-alias-v1.0.1.zip",
+    "hash": "4E62FBCBF73B086C34063FC27F6EC706D1E1990C7CD66A0B35FD7931C402EA1B",
+    "bin": [["alias.cmd", "alias"]],
     "checkver": "github",
-     "autoupdate": {
-         "url":
-            "https://github.com/Nidzoki/win-alias/releases/download/v$version/alias.exe"
-     }
+    "autoupdate": {
+        "url": "https://github.com/Nidzoki/win-alias/releases/download/v$version/win-alias-v$version.zip"
+    }
 }
